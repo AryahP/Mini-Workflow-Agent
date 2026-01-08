@@ -1,4 +1,4 @@
-# AgenticAI - Browser Automation Evaluation
+# Mini-Workflow-Agent - Browser Automation Evaluation
 
 An end-to-end system for evaluating browser automation agents using a controlled Next.js web application.
 
@@ -125,9 +125,3 @@ tasks = [
     ("new_task", run_new_task),  # Add here
 ]
 ```
-
-## Requirements
-
-- Node.js (for Next.js and Playwright server)
-- Python 3.8+ (for agent tasks)
-- Python packages: `requests`
